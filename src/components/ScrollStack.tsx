@@ -30,7 +30,6 @@ export interface ScrollStackProps {
   useWindowScroll?: boolean;
   onStackComplete?: () => void;
 }
-
 const ScrollStack: React.FC<ScrollStackProps> = ({
   children,
   className = '',

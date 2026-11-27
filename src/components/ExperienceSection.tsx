@@ -9,7 +9,6 @@ interface RouteStop {
   organization: string;
   description: string;
 }
-
 const journey: RouteStop[] = [
   {
     id: '01',
@@ -48,7 +47,6 @@ export const ExperienceSection: React.FC = () => {
     target: containerRef,
     offset: ['start 70%', 'end 90%'],
   });
-
   const lineHeight = useTransform(scrollYProgress, [0, 1], ['0%', '100%']);
 
   return (
@@ -61,7 +59,7 @@ export const ExperienceSection: React.FC = () => {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40rem] h-[40rem] bg-[#D4AF37]/[0.03] rounded-full blur-[150px] pointer-events-none" />
 
       <div className="max-w-4xl mx-auto w-full relative z-10">
-        
+
         {/* Eyebrow Header */}
         <motion.div
           initial={{ opacity: 0, x: -20 }}
@@ -102,10 +100,10 @@ export const ExperienceSection: React.FC = () => {
 
         {/* Minimalist Route Map */}
         <div className="relative w-full">
-          
+
           {/* Background Track */}
           <div className="absolute left-[19px] md:left-[140px] top-4 bottom-8 w-[1px] bg-[#8C6D4F]/20" />
-          
+
           {/* Animated Gold Track */}
           <motion.div
             style={{ height: lineHeight }}
@@ -150,15 +148,15 @@ export const ExperienceSection: React.FC = () => {
                   >
                     {stop.title}
                   </h3>
-                  
-                  <span 
+
+                  <span
                     className="block text-[10px] font-medium tracking-[0.2em] uppercase text-[#8C6D4F] mb-2"
                     style={{ fontFamily: "'Montserrat', sans-serif" }}
                   >
                     {stop.organization}
                   </span>
-                  
-                  <p 
+
+                  <p
                     className="text-xs sm:text-[13px] font-light text-[#A8988B] leading-[1.7] max-w-lg group-hover:text-[#D5CBC0] transition-colors"
                     style={{ fontFamily: "'Montserrat', sans-serif" }}
                   >
