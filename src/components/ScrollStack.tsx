@@ -13,8 +13,6 @@ export const ScrollStackItem: React.FC<ScrollStackItemProps> = ({
 }) => (
   <div className={`scroll-stack-card ${itemClassName}`.trim()}>{children}</div>
 );
-
-
 export interface ScrollStackProps {
   children: React.ReactNode;
   className?: string;
@@ -30,7 +28,6 @@ export interface ScrollStackProps {
   useWindowScroll?: boolean;
   onStackComplete?: () => void;
 }
-
 const ScrollStack: React.FC<ScrollStackProps> = ({
   children,
   className = '',
