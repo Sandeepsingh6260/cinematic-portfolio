@@ -39,6 +39,7 @@ const projects: Project[] = [
       { label: 'SECURITY', value: 'JWT & RBAC' },
     ],
   },
+
   {
     number: '02',
     title: 'PSchool Onboarding & Management',
