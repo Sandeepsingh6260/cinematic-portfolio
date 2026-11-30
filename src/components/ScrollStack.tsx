@@ -1,19 +1,16 @@
 import React, { useLayoutEffect, useRef, useCallback } from 'react';
 import Lenis from 'lenis';
 import './ScrollStack.css';
-
 export interface ScrollStackItemProps {
   children: React.ReactNode;
   itemClassName?: string;
 }
-
 export const ScrollStackItem: React.FC<ScrollStackItemProps> = ({
   children,
   itemClassName = '',
 }) => (
   <div className={`scroll-stack-card ${itemClassName}`.trim()}>{children}</div>
 );
-
 export interface ScrollStackProps {
   children: React.ReactNode;
   className?: string;
@@ -214,7 +211,6 @@ const ScrollStack: React.FC<ScrollStackProps> = ({
     lenisRef.current = lenis;
     return lenis;
   }, [handleScroll]);
-
   useLayoutEffect(() => {
     const cards = Array.from(
       document.querySelectorAll('.scroll-stack-card')
@@ -242,7 +238,6 @@ const ScrollStack: React.FC<ScrollStackProps> = ({
 
     setupLenis();
     updateCardTransforms();
-
     return () => {
       if (animationFrameRef.current) {
         cancelAnimationFrame(animationFrameRef.current);
@@ -270,7 +265,6 @@ const ScrollStack: React.FC<ScrollStackProps> = ({
     setupLenis,
     updateCardTransforms,
   ]);
-
   return (
     <div className={`scroll-stack-scroller ${className}`.trim()} ref={scrollerRef}>
       <div className="scroll-stack-inner">

@@ -63,7 +63,6 @@ const cardVariants: Variants = {
 
 export const SkillsSection: React.FC = () => {
   const [, setHoveredIdx] = useState<number | null>(null);
-
   return (
     <section
       id="skills"
@@ -74,7 +73,7 @@ export const SkillsSection: React.FC = () => {
       <div className="absolute bottom-10 right-1/4 w-[28rem] h-[28rem] bg-[#8C6D4F]/5 rounded-full blur-[160px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto w-full relative z-10">
-        
+
         {/* Eyebrow Header */}
         <motion.div
           initial={{ opacity: 0, x: -20 }}
@@ -146,7 +145,6 @@ export const SkillsSection: React.FC = () => {
                   {block.stat}
                 </span>
               </div>
-
               {/* Title */}
               <h3
                 className="text-3xl sm:text-4xl font-normal tracking-wide text-white mb-3 group-hover:text-[#F7E7C4] transition-colors"
@@ -154,7 +152,6 @@ export const SkillsSection: React.FC = () => {
               >
                 {block.title}
               </h3>
-
               {/* Description */}
               <p
                 className="text-xs sm:text-sm text-[#A8988B] font-light leading-relaxed mb-7 max-w-xl group-hover:text-[#D5CBC0] transition-colors"
@@ -178,10 +175,8 @@ export const SkillsSection: React.FC = () => {
             </motion.div>
           ))}
         </motion.div>
-
       </div>
     </section>
   );
 };
-
 export default SkillsSection;

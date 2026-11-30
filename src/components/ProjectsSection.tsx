@@ -12,7 +12,6 @@ interface Project {
   tech: string[];
   metrics: { label: string; value: string }[];
 }
-
 const projects: Project[] = [
   {
 
